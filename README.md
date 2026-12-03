@@ -1,4 +1,4 @@
-# TechieMan — Learn to Code by Fighting Code
+# TechieMan — Learn to Code by Fighting with Concepts or Languages
 
 > **What if every bug you ever hit was a monster — and the only way to
 > beat it was to truly understand it?**
