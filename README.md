@@ -21,7 +21,7 @@ you fight it.**
 
 ## Watch the introduction video
 
-![TechieMan — the 60-second introduction video](assets/launch-video.mp4)
+![TechieMan — the 60-second introduction video](https://github.com/user-attachments/assets/c7e02f2d-81b0-48dd-a864-b94a156274cc)
 
 The video is the game's thesis in 60 seconds: an ink drop on paper, a hero
 on a cracked road under a crescent moon, the world breaking apart, a 12-hit
@@ -223,6 +223,6 @@ on the website — you never leave the site or fill in a separate form.
   repository while the game is in active development.
 - The promotional website: `index.html` at the root of this repo
   (GitHub Pages: https://mr-vishwet.github.io/techieman-official/).
-- The introduction video: embedded above, in this repo at
-  `assets/launch-video.mp4` (60 MB) — also on
+- The introduction video: embedded above (plays inline), also in this repo at
+  `assets/launch-video.mp4` (720p, 19 MB) — and on
   [YouTube](https://youtu.be/Erf3Do1TFRo?si=Tx40Vsd0qZKKTsXT).
