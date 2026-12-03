@@ -16,20 +16,12 @@ you fight it.**
 
 ## Watch the introduction video
 
-[![TechieMan — introduction video](images/video-thumbnail.jpg)](https://www.youtube.com/watch?v=REPLACE_WITH_VIDEO_ID)
-
-**[▶ Watch the 60-second introduction video on YouTube](https://www.youtube.com/watch?v=REPLACE_WITH_VIDEO_ID)**
-· or [download the video file directly (MP4, 60 MB)](assets/launch-video.mp4)
+![TechieMan — the 60-second introduction video](assets/launch-video.mp4)
 
 *The introduction video was created with
 **[Cardboard.ai](https://cardboard.ai)** — thank you to the Cardboard team
 for the tool that made this video possible. Cardboard is an agentic AI video
 editor in the browser; the video above was made with it.*
-
-> **Note:** the YouTube link above is a placeholder. The video file is in
-> this repository at `assets/launch-video.mp4` — once it is uploaded to
-> YouTube, replace `REPLACE_WITH_VIDEO_ID` with the real video ID in this
-> README and on the website.
 
 ---
 
@@ -408,16 +400,11 @@ Want to know when the full game is built? Leave your name and email and
 we will reach out to you when it is ready. No spam, no selling your
 details — one email when the game is out.
 
-### 👉 [Notify Me — join the wishlist](https://forms.gle/REPLACE_WITH_FORM_LINK)
+### 👉 Join the wishlist on the [promotional website](https://mr-vishwet.github.io/techieman-official/#notify)
 
-*The wishlist is a short Google Form (name + email, and optionally which
-language you want to learn first). Responses go to a private sheet owned
-by the developer, so he can email everyone on the list when the full game
-is built. Your email is only used for that one announcement.*
-
-> **Note:** the form link above is a placeholder. The developer creates
-> the Google Form (about 2 minutes — name + email fields) and replaces
-> `REPLACE_WITH_FORM_LINK` with the real link here and on the website.
+Enter your name and email in the form on the website — it goes straight
+to the developer's private list. You never leave the site and never fill
+in a separate form. Your email is only used for that one announcement.
 
 ---
 
@@ -438,7 +425,8 @@ is built. Your email is only used for that one announcement.*
 
 - The game: this repository (public). The source code is in a private
   repository while the game is in active development.
-- The promotional website: see `website/` in this repo
-  (published with GitHub Pages).
-- The introduction video: [YouTube](https://www.youtube.com/watch?v=REPLACE_WITH_VIDEO_ID)
-  · [MP4 in this repo (60 MB)](assets/launch-video.mp4)
+- The promotional website: the `index.html` at the root of this repo
+  (published with GitHub Pages at
+  https://mr-vishwet.github.io/techieman-official/).
+- The introduction video: the 60-second video is embedded above and
+  lives in this repo at `assets/launch-video.mp4` (60 MB).
