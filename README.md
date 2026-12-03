@@ -23,7 +23,7 @@ you fight it.**
 
 ![TechieMan — the 60-second introduction video](assets/launch-video.mp4)
 
-▶ **[Watch it on YouTube](REPLACE_WITH_YOUTUBE_URL)**
+▶ **[Watch it on YouTube](https://youtu.be/Erf3Do1TFRo?si=Tx40Vsd0qZKKTsXT)**
 
 *Created with **[Cardboard.ai](https://cardboard.ai)** — an agentic AI video
 editor in the browser.*
@@ -203,4 +203,4 @@ on the website — you never leave the site or fill in a separate form.
   (GitHub Pages: https://mr-vishwet.github.io/techieman-official/).
 - The introduction video: embedded above, in this repo at
   `assets/launch-video.mp4` (60 MB) — also on
-  [YouTube](REPLACE_WITH_YOUTUBE_URL).
+  [YouTube](https://youtu.be/Erf3Do1TFRo?si=Tx40Vsd0qZKKTsXT).
