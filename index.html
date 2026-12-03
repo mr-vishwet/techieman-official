@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechieMan — Learn to Code by Fighting Code</title>
+<meta name="description" content="TechieMan is a 3D action-learning game: a developer learns programming in arcade mode. Hard concepts are villains. Languages are the main bosses.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">TECHIEMAN</a>
+    <nav class="nav">
+      <a href="#idea">The Idea</a>
+      <a href="#heroes">Heroes</a>
+      <a href="#villains">Villains</a>
+      <a href="#troops">Troops</a>
+      <a href="#gameplay">Gameplay</a>
+      <a href="#world">World</a>
+      <a href="#status">Status</a>
+      <a class="nav-cta" href="#notify">Notify Me</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">A 3D action-learning game — in development</p>
+      <h1>Learn to code<br>by <span class="strike">fighting</span> code.</h1>
+      <p class="tagline">A developer learns programming in arcade mode.
+      Hard concepts are villains. Languages are the main bosses.
+      You don't study code to survive this world — you fight it.</p>
+      <div class="video">
+        <video controls preload="metadata" poster="../images/video-thumbnail.jpg" src="../assets/launch-video.mp4">
+          Your browser does not support the video tag.
+          <a href="../assets/launch-video.mp4">Download the introduction video (MP4, 60 MB)</a>
+        </video>
+        <p class="video-note">The 60-second introduction video.
+        Also on <a href="https://www.youtube.com/watch?v=REPLACE_WITH_VIDEO_ID">YouTube</a>
+        (link coming once it is uploaded).
+        Created with <a href="https://cardboard.ai">Cardboard.ai</a>.</p>
+      </div>
+      <p class="hero-cta">
+        <a class="btn btn-dark" href="#notify">Notify Me — join the wishlist</a>
+        <a class="btn btn-light" href="#idea">What is TechieMan?</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- THE IDEA -->
+  <section id="idea" class="section">
+    <div class="wrap">
+      <h2>The Idea</h2>
+      <p class="lede">You play a developer — <strong>TechieMan</strong> — fighting
+      through the kingdoms of programming languages. Every hard concept is a
+      living villain: a <code>NullPointerException</code> is a cloaked lord, an
+      <code>IndentationError</code> shifts the ground under your feet, a
+      <code>RecursionError</code> splits into copies of itself. Beat the
+      troops, solve the puzzles, defeat the language's major boss — and
+      finally the language itself.</p>
+      <p>The point is not to quiz you. It is to make you <strong>learn
+      programming to survive the world</strong> — the concept is the weapon,
+      and the fight is the lesson.</p>
+      <figure>
+        <img src="../images/gameplay/gameplay_expectation_01_world_map_grid.png" alt="The world map — PYTHON KINGDOM, JAVA FORTRESS, C++ CITADEL, NULL POINTER KINGDOM, RUBY KING. LEARN. FIGHT. CONQUER.">
+        <figcaption>The world map: PYTHON KINGDOM, JAVA FORTRESS, C++ CITADEL,
+        NULL POINTER KINGDOM, RUBY KING. “LEARN. FIGHT. CONQUER.” — design art
+        from the gameplay thread; the first playable world is Kotlin Road
+        Chapter 1.</figcaption>
+      </figure>
+      <div class="facts">
+        <div class="fact"><span class="fact-num">8</span><span class="fact-label">Heroes</span></div>
+        <div class="fact"><span class="fact-num">6</span><span class="fact-label">Villains</span></div>
+        <div class="fact"><span class="fact-num">20</span><span class="fact-label">Troops</span></div>
+        <div class="fact"><span class="fact-num">50–60</span><span class="fact-label">Levels per language</span></div>
+        <div class="fact"><span class="fact-num">16</span><span class="fact-label">Actions per character</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HEROES -->
+  <section id="heroes" class="section section-alt">
+    <div class="wrap">
+      <h2>The Heroes — 8 of them</h2>
+      <p class="lede">Eight developers, each a different discipline. Every hero
+      is a proper 3D model (~10k–20k triangles) with 16 actions, and a chest
+      word that is <strong>structural</strong> — built into the armour as
+      geometry, never a flat printed logo.</p>
+      <figure>
+        <img src="../images/heroes/techieman_final_hero_roster_sheet.png" alt="The eight heroes: TechieMan, Kernel, Coder, Developer, Logic Wizard, Algorithm, Byte, Cipher.">
+        <figcaption>The eight heroes.</figcaption>
+      </figure>
+      <div class="cards">
+        <div class="card"><h3>TechieMan</h3><p class="chest">CODE + LEARN / BUILD / SOLVE</p><p>Codex Pen-Staff · Pale yellow · The player.</p></div>
+        <div class="card"><h3>Kernel</h3><p class="chest">GUARDIAN</p><p>Root Shield + Kernel Hammer · Soft green.</p></div>
+        <div class="card"><h3>Coder</h3><p class="chest">DEBUG</p><p>Breakpoint Rapier · Muted red.</p></div>
+        <div class="card"><h3>Developer</h3><p class="chest">CODE / LEARN / CONQUER</p><p>Genesis Pen-Staff · Pale yellow.</p></div>
+        <div class="card"><h3>Logic Wizard</h3><p class="chest">LOGIC / IF / ELSE</p><p>Branching Wand · Soft green / pale yellow.</p></div>
+        <div class="card"><h3>Algorithm</h3><p class="chest">ALGO</p><p>Algorithm Bow · Pale yellow.</p></div>
+        <div class="card"><h3>Byte</h3><p class="chest">HACKER</p><p>Exploit Blades (dual) · Muted red.</p></div>
+        <div class="card"><h3>Cipher</h3><p class="chest">ARCHITECT</p><p>Glyph Loom · Soft green.</p></div>
+      </div>
+      <figure>
+        <img src="../images/heroes/techieman_detailed_character_reference.png" alt="TechieMan in detail: black armour, black cape, solid white CODE, Codex Pen-Staff.">
+        <figcaption>TechieMan in detail: black armour, black cape, solid white
+        CODE, the Codex Pen-Staff with its fountain nib, and soft-green wisps
+        at the left hand.</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/heroes/remaining_four_heroes_mesh_and_asset_turnaround_board.png" alt="Logic Wizard, Algorithm, Byte, and Cipher.">
+        <figcaption>Logic Wizard, Algorithm, Byte, and Cipher.</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/heroes/techieman_16_action_visual_poster.png" alt="TechieMan — all 16 actions.">
+        <figcaption>Every hero has the same 16 canonical actions: idle, walk,
+        run, jump, fall, light/heavy attack, guard, perfect guard, dodge, air
+        attack, hit reaction, knockdown, revive, power cast, ultimate.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- VILLAINS -->
+  <section id="villains" class="section">
+    <div class="wrap">
+      <h2>The Villains</h2>
+      <p class="lede">Villains are monstrous, fully-humanoid
+      <strong>letter-built</strong> figures — the text IS the character.
+      A villain's name is its body. NULLPOINTER is the model for all of
+      them.</p>
+      <figure>
+        <img src="../images/villains/techieman_language_villains_sheet.png" alt="The language villains.">
+        <figcaption>The language villains.</figcaption>
+      </figure>
+      <div class="cards">
+        <div class="card boss"><h3>NULLPOINTER</h3><p class="chest">Major boss of Kotlin</p><p>A cloaked lord built from the letters of its name. Deflect/guard duels, phases, redirection, guided spears. Even the smallest mistake can break everything.</p></div>
+        <div class="card boss"><h3>TIMEOUT</h3><p class="chest">Major boss of Python</p><p>A countdown fight — “I can wait as long as it takes.”</p></div>
+        <div class="card boss"><h3>PYTHON</h3><p class="chest">Final boss of Python</p><p>A giant serpent whose body is the Zen of Python; each Zen line is a real attack pattern.</p></div>
+        <div class="card boss"><h3>KOTLIN</h3><p class="chest">Final boss of Kotlin</p><p>The language itself. Very cruel.</p></div>
+      </div>
+      <p><strong>Section villains (Python):</strong> INDENTATION (World 1 —
+      Syntax &amp; Indentation), THE GIL (World 5 — Async &amp; Concurrency),
+      NONE (World 6 — The Zen).</p>
+      <figure>
+        <img src="../images/gameplay/gameplay_expectation_02_nullpointer_arena.png" alt="The Null Pointer boss arena.">
+        <figcaption>The Null Pointer boss arena: red boss bar, “The Final
+        Compile”, minimap, and the touch controls.</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/gameplay/gameplay_expectation_20_nullpointer_story_frame1.png" alt="NullPointer story frame 1 — The Kingdom of Nothing.">
+        <figcaption>NullPointer story frame 1, “The Kingdom of Nothing”: the
+        NullPointer Lord warns CODE that even the smallest mistake can break
+        everything. Learning objective: what null means, why accessing a
+        non-existent object throws, and how to prevent it.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- TROOPS -->
+  <section id="troops" class="section section-alt">
+    <div class="wrap">
+      <h2>The Troops</h2>
+      <p class="lede">Twenty troops are built — <strong>15 Python</strong> and
+      <strong>5 Kotlin</strong> — each a proper 3D model with the same 16
+      actions and the same letter-built rule.</p>
+      <div class="two-col">
+        <div>
+          <h3>Kotlin troops</h3>
+          <ul>
+            <li>NULL Wisp</li>
+            <li>Elvis Imp</li>
+            <li>−1 Skitterer</li>
+            <li>EXCEPTION Brute</li>
+            <li>Lateinit Golem (Chapter 4 mini-boss)</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Python troops</h3>
+          <ul>
+            <li>IndentationError · NameError · TypeError · KeyError</li>
+            <li>IndexError · ImportError · ZeroDivisionError</li>
+            <li>AttributeError · ValueError · RecursionError</li>
+            <li>None / NoneType · The GIL · Mutable Default</li>
+            <li>Decorator · Async / Await</li>
+          </ul>
+        </div>
+      </div>
+      <figure>
+        <img src="../images/troops/nullpointer_troop_design_sheet.png" alt="The NullPointer troop designs.">
+        <figcaption>The NullPointer troop designs.</figcaption>
+      </figure>
+      <p class="note">The 8 NullPointer family troops (Scamp, Dereference
+      Gunner, Dangling Node, Nil Weaver, Safe-Checker, and others) are a
+      separate scope decision and are <strong>deferred</strong> — not part of
+      the current build.</p>
+    </div>
+  </section>
+
+  <!-- GAMEPLAY -->
+  <section id="gameplay" class="section">
+    <div class="wrap">
+      <h2>The Gameplay</h2>
+      <p class="lede">The core loop, in order: cutscene → explore → fight
+      troops → concept checkpoint → puzzle → timed boss challenge → language
+      boss battle.</p>
+
+      <h3>Troop combat</h3>
+      <p>Light/heavy attacks, guard and perfect guard (a 0.15-second window),
+      dodge, knockdown and revive. One swing can hit many troops at once —
+      the combo counter climbs.</p>
+      <figure>
+        <img src="../images/gameplay/gameplay_expectation_06_troop_combat_quiz.png" alt="Troop combat — a golden sword arc hitting many troops at once.">
+        <figcaption>Troop combat: a golden sword arc hitting many troops at
+        once, combo counter, boss bar, and a quiz bar along the bottom.</figcaption>
+      </figure>
+
+      <h3>The narrator freezes the world</h3>
+      <p>Theory moments pause the game — the whole world freezes completely
+      and only the hero and the narrator move. The narrator <strong>teaches</strong>
+      the concept (never quizzes). The narrator also tells
+      <strong>historical lore</strong>: Alan Turing (variables, the universal
+      machine, the origin of logic — 1936/1945), Grace Hopper (loops, 1945),
+      Aryabhata (zero).</p>
+      <figure>
+        <img src="../images/gameplay/gameplay_expectation_13_frozen_narrator_compile.png" alt="The frozen world — the narrator teaches Compile.">
+        <figcaption>The narrator scene: the world is frozen mid-battle —
+        troops hang in the air — while the narrator explains the concept.</figcaption>
+      </figure>
+
+      <h3>Quiz gates are timed puzzles</h3>
+      <p>A quiz sits in the middle like a puzzle: <strong>20 seconds on the
+      clock</strong>. Solve it and the door opens — or you kill the villain.
+      Fail and the villain gives you a death punch (40 damage; lethal only
+      below 40 HP, then knockdown auto-revives — never an instant
+      game-over). Questions are real concepts only. The first quiz gate sits
+      after wave 1 of Chapter 1.</p>
+      <figure>
+        <img src="../images/gameplay/gameplay_expectation_12_quiz_time_103_combo.png" alt="Quiz Time — 103 COMBO, the Java class question, and the countdown.">
+        <figcaption>Quiz Time: 103 COMBO, the Java class question, and the
+        countdown.</figcaption>
+      </figure>
+
+      <h3>Bullet time</h3>
+      <p>Every 4th boss attack is a <strong>fatal attack</strong>: a longer
+      tell, then a guided spear (70 damage). A 3-second slow-motion window
+      opens with a cinematic camera push-in on the boss. Deflect the spear
+      inside the window and the boss staggers; let the window expire and the
+      hit lands.</p>
+      <figure>
+        <img src="../images/gameplay/gameplay_expectation_19_stack_overflow_slowmo.png" alt="Slow motion — the fatal attack.">
+        <figcaption>Slow motion — the fatal attack.</figcaption>
+      </figure>
+
+      <h3>Cinematic cutscenes</h3>
+      <p>Between gameplay, hero and villains exchange dialogues and warnings
+      in close-up, real 3D — the world frozen, only hero and villain
+      animated. The first is NullPointerFrame1, “The Kingdom of Nothing”
+      (5 shots, ~23 seconds).</p>
+      <figure>
+        <img src="../images/gameplay/gameplay_expectation_08_dialogue_code_vs_nullpointer.png" alt="Dialogue — CODE vs NullPointer.">
+        <figcaption>“You think you can break the rules? In this world, I
+        write them.” — “I don't follow rules. I break them to build
+        something better.”</figcaption>
+      </figure>
+
+      <h3>Controls — touch and keyboard/mouse</h3>
+      <p>The game supports both: <strong>touch</strong> (virtual joystick
+      bottom-left, action-button cluster bottom-right) and
+      <strong>keyboard/mouse PC mode</strong> (WASD, Space jump, mouse light
+      attack, K hold-release heavy, guard, Shift dodge, E/R powers,
+      middle-drag orbit, wheel zoom). The mode auto-detects from the device
+      last used and the HUD adjusts per mode.</p>
+      <figure>
+        <img src="../images/gameplay/gameplay_expectation_21_arrays_grid.png" alt="Arrays — the concept, frame by frame.">
+        <figcaption>Arrays — a concept taught as ten frames, one scene each:
+        <code>int arr[4] = {10, 20, 30, 40}</code> and what each index holds.
+        This is how a concept becomes a level.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- WORLD -->
+  <section id="world" class="section section-alt">
+    <div class="wrap">
+      <h2>The World</h2>
+      <p class="lede">A ruined gothic world in black ink: cracked stone,
+      gothic towers, chains, floating islands, grey stormy sky and mist. The
+      camera is third-person behind the hero, free 360° orbit — you roam the
+      world, it is not a corridor.</p>
+      <p>The first arena is <strong>Kotlin Road, Chapter 1 — “The Hollow
+      <code>?</code>”</strong>, a checkpoint road with a stone gate and a
+      glowing sigil. Then Chapter 2, “One Past the End”; Chapter 3, “The
+      Uncaught”; Chapter 4, “The Unfinished”. After Kotlin comes
+      <strong>Python</strong> — six worlds of ten levels each.</p>
+      <figure>
+        <img src="../images/gameplay/gameplay_preview1.png" alt="The dark gothic world — Kotlin Road.">
+        <figcaption>The world look, from the Drive gameplay previews that
+        govern it: dark wet cracked stone, grey stormy sky, floating islands,
+        chains, gothic towers. The hero is large in frame, sharp and
+        detailed.</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/gameplay/gameplay_preview2.png" alt="The checkpoint road.">
+        <figcaption>The checkpoint road.</figcaption>
+      </figure>
+      <figure>
+        <img src="../images/gameplay/gameplay_preview3.png" alt="The ruined world.">
+        <figcaption>The ruined world.</figcaption>
+      </figure>
+      <p><strong>The look:</strong> ink manga — pure black-and-white with
+      subtle power accents in active effects only. Green for logic and
+      success, gold/yellow for attacks and smashes, red for danger and boss
+      bars. Characters are letter-built, never boxy geometry.</p>
+    </div>
+  </section>
+
+  <!-- STATUS -->
+  <section id="status" class="section">
+    <div class="wrap">
+      <h2>Status — honestly</h2>
+      <p class="lede">This is where the game actually is. No hype, no
+      pretending.</p>
+      <div class="two-col">
+        <div>
+          <h3>Done</h3>
+          <ul>
+            <li>Roster complete and verified: 8 heroes + 6 villains + 20 troops.</li>
+            <li>World complete: Kotlin Road Chapter 1 — “The Hollow ?”.</li>
+            <li>Systems authored and integration-verified (player, combat, level flow, troop AI, boss, narrator, quiz gates, audio, input modes, HUD, bullet time, cutscenes, lore).</li>
+            <li>Core loop proven in playtests (levels start, waves attack, narrator pause + resume, boss redirection, LightAttack swing).</li>
+            <li>Dark-world rework (dots removed, clean textures, dark gothic lighting, free 360° camera).</li>
+          </ul>
+        </div>
+        <div>
+          <h3>In progress / not yet</h3>
+          <ul>
+            <li>Next build (r14): compile passed, but the final link was interrupted by a license death. Re-run needed. Current playable build is r13.</li>
+            <li>Boss deflect: not yet proven (test staged).</li>
+            <li>World mood pass, scene wiring, and quiz-gate wiring: owed.</li>
+            <li>Audio: the system runs, but there are no audio assets yet — the game currently plays silent.</li>
+            <li>No public playable build. No release date. No platforms announced.</li>
+          </ul>
+        </div>
+      </div>
+      <p><strong>The honest summary:</strong> the game is real, the
+      characters and the first world exist, the systems are written, and the
+      core loop plays — but it is not finished, and this page will say so
+      until it is.</p>
+    </div>
+  </section>
+
+  <!-- NOTIFY ME -->
+  <section id="notify" class="section section-dark">
+    <div class="wrap">
+      <h2>Notify Me</h2>
+      <p class="lede">Want to know when the full game is built? Leave your
+      name and email and we will reach out to you when it is ready. No spam,
+      no selling your details — one email when the game is out.</p>
+      <p>
+        <a class="btn btn-light btn-big" href="https://forms.gle/REPLACE_WITH_FORM_LINK">👉 Join the wishlist</a>
+      </p>
+      <p class="note">The wishlist is a short Google Form (name + email, and
+      optionally which language you want to learn first). Responses go to a
+      private sheet owned by the developer, so he can email everyone on the
+      list when the full game is built. Your email is only used for that one
+      announcement.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>TechieMan</strong> — Code · Learn · Conquer. Learn everything
+    with Techie.</p>
+    <p>Introduction video created with
+    <a href="https://cardboard.ai">Cardboard.ai</a> — an agentic AI video
+    editor in the browser.</p>
+    <p>Gameplay-expectation images are design references for the game, not
+    screenshots of the built game. The in-game world is Kotlin Road Chapter 1
+    and the playable build is r13.</p>
+    <p>Designed and built by Vishwet Nadimetla. The source code lives in a
+    private repository while the game is in active development.</p>
+  </div>
+</footer>
+
+</body>
+</html>
