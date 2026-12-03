@@ -5,13 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TechieMan — Learn to Code by Fighting Code</title>
 <meta name="description" content="TechieMan is a 3D action-learning game: a developer learns programming in arcade mode. Hard concepts are villains. Languages are the main bosses.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="#top">TECHIEMAN</a>
+    <a class="brand" href="#top">TECHIEMAN<span class="brand-dot">.</span></a>
     <nav class="nav">
       <a href="#idea">The Idea</a>
       <a href="#heroes">Heroes</a>
@@ -30,31 +33,51 @@
   <!-- HERO -->
   <section class="hero">
     <div class="wrap">
-      <p class="kicker">A 3D action-learning game — in development</p>
-      <h1>Learn to code<br>by <span class="strike">fighting</span> code.</h1>
+      <p class="whatif">What if every bug you ever hit was a monster — and the
+      only way to beat it was to truly understand it?</p>
+      <h1>Learn to code<br>by <span class="red">fighting</span> code.</h1>
       <p class="tagline">A developer learns programming in arcade mode.
       Hard concepts are villains. Languages are the main bosses.
       You don't study code to survive this world — you fight it.</p>
+
       <div class="video">
         <video controls preload="metadata" poster="images/video-thumbnail.jpg" src="assets/launch-video.mp4">
           Your browser does not support the video tag.
           <a href="assets/launch-video.mp4">Download the introduction video (MP4, 60 MB)</a>
         </video>
-        <p class="video-note">The 60-second introduction video, right here
-        in this repository. Created with
-        <a href="https://cardboard.ai">Cardboard.ai</a>.</p>
       </div>
+      <p class="video-note">The 60-second introduction video. Created with
+      <a href="https://cardboard.ai">Cardboard.ai</a> — an agentic AI video
+      editor in the browser.</p>
+
       <p class="hero-cta">
-        <a class="btn btn-dark" href="#notify">Notify Me — join the wishlist</a>
-        <a class="btn btn-light" href="#idea">What is TechieMan?</a>
+        <a class="btn btn-gold" href="#notify">Notify Me — join the wishlist</a>
+        <a class="btn btn-ghost" href="REPLACE_WITH_YOUTUBE_URL">▶ Watch on YouTube</a>
+        <a class="btn btn-ghost" href="#idea">What is TechieMan?</a>
       </p>
+      <p class="hero-foot">In active development — no public playable build
+      yet. The roster, the first world, and the systems are built.</p>
+    </div>
+  </section>
+
+  <!-- FACT STRIP -->
+  <section class="facts-band">
+    <div class="wrap">
+      <div class="facts">
+        <div class="fact"><span class="fact-num">8</span><span class="fact-label">Heroes</span></div>
+        <div class="fact"><span class="fact-num">6</span><span class="fact-label">Villains</span></div>
+        <div class="fact"><span class="fact-num">20</span><span class="fact-label">Troops</span></div>
+        <div class="fact"><span class="fact-num">50–60</span><span class="fact-label">Levels / language</span></div>
+        <div class="fact"><span class="fact-num">16</span><span class="fact-label">Actions each</span></div>
+      </div>
     </div>
   </section>
 
   <!-- THE IDEA -->
   <section id="idea" class="section">
     <div class="wrap">
-      <h2>The Idea</h2>
+      <p class="kicker">01 — The Idea</p>
+      <h2>Code is a world.<br>Bugs are monsters.</h2>
       <p class="lede">You play a developer — <strong>TechieMan</strong> — fighting
       through the kingdoms of programming languages. Every hard concept is a
       living villain: a <code>NullPointerException</code> is a cloaked lord, an
@@ -72,24 +95,17 @@
         from the gameplay thread; the first playable world is Kotlin Road
         Chapter 1.</figcaption>
       </figure>
-      <div class="facts">
-        <div class="fact"><span class="fact-num">8</span><span class="fact-label">Heroes</span></div>
-        <div class="fact"><span class="fact-num">6</span><span class="fact-label">Villains</span></div>
-        <div class="fact"><span class="fact-num">20</span><span class="fact-label">Troops</span></div>
-        <div class="fact"><span class="fact-num">50–60</span><span class="fact-label">Levels per language</span></div>
-        <div class="fact"><span class="fact-num">16</span><span class="fact-label">Actions per character</span></div>
-      </div>
     </div>
   </section>
 
   <!-- HEROES -->
   <section id="heroes" class="section section-alt">
     <div class="wrap">
-      <h2>The Heroes — 8 of them</h2>
-      <p class="lede">Eight developers, each a different discipline. Every hero
-      is a proper 3D model (~10k–20k triangles) with 16 actions, and a chest
-      word that is <strong>structural</strong> — built into the armour as
-      geometry, never a flat printed logo.</p>
+      <p class="kicker">02 — The Heroes</p>
+      <h2>Eight developers.<br>Eight disciplines.</h2>
+      <p class="lede">Every hero is a proper 3D model (~10k–20k triangles) with
+      16 actions, and a chest word that is <strong>structural</strong> — built
+      into the armour as geometry, never a flat printed logo.</p>
       <figure>
         <img src="images/heroes/techieman_final_hero_roster_sheet.png" alt="The eight heroes: TechieMan, Kernel, Coder, Developer, Logic Wizard, Algorithm, Byte, Cipher.">
         <figcaption>The eight heroes.</figcaption>
@@ -104,6 +120,11 @@
         <div class="card"><h3>Byte</h3><p class="chest">HACKER</p><p>Exploit Blades (dual) · Muted red.</p></div>
         <div class="card"><h3>Cipher</h3><p class="chest">ARCHITECT</p><p>Glyph Loom · Soft green.</p></div>
       </div>
+      <figure>
+        <img src="images/heroes/techieman_8_heroes_monochrome_with_subtle_power_accents.png" alt="The eight heroes in monochrome with subtle power accents.">
+        <figcaption>Monochrome with subtle power accents — colour only in
+        active effects, never as decoration.</figcaption>
+      </figure>
       <figure>
         <img src="images/heroes/techieman_detailed_character_reference.png" alt="TechieMan in detail: black armour, black cape, solid white CODE, Codex Pen-Staff.">
         <figcaption>TechieMan in detail: black armour, black cape, solid white
@@ -124,16 +145,20 @@
   </section>
 
   <!-- VILLAINS -->
-  <section id="villains" class="section">
+  <section id="villains" class="section section-dark">
     <div class="wrap">
-      <h2>The Villains</h2>
+      <p class="kicker">03 — The Villains</p>
+      <h2>The text <span class="red">is</span> the character.</h2>
       <p class="lede">Villains are monstrous, fully-humanoid
-      <strong>letter-built</strong> figures — the text IS the character.
-      A villain's name is its body. NULLPOINTER is the model for all of
-      them.</p>
+      <strong>letter-built</strong> figures — a villain's name is its body.
+      NULLPOINTER is the model for all of them.</p>
       <figure>
         <img src="images/villains/techieman_language_villains_sheet.png" alt="The language villains.">
         <figcaption>The language villains.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/villains/hero_villaians.png" alt="Heroes and villains.">
+        <figcaption>Heroes and villains.</figcaption>
       </figure>
       <div class="cards">
         <div class="card boss"><h3>NULLPOINTER</h3><p class="chest">Major boss of Kotlin</p><p>A cloaked lord built from the letters of its name. Deflect/guard duels, phases, redirection, guided spears. Even the smallest mistake can break everything.</p></div>
@@ -160,9 +185,10 @@
   </section>
 
   <!-- TROOPS -->
-  <section id="troops" class="section section-alt">
+  <section id="troops" class="section">
     <div class="wrap">
-      <h2>The Troops</h2>
+      <p class="kicker">04 — The Troops</p>
+      <h2>Twenty troops.<br>One swing, many enemies.</h2>
       <p class="lede">Twenty troops are built — <strong>15 Python</strong> and
       <strong>5 Kotlin</strong> — each a proper 3D model with the same 16
       actions and the same letter-built rule.</p>
@@ -192,6 +218,10 @@
         <img src="images/troops/nullpointer_troop_design_sheet.png" alt="The NullPointer troop designs.">
         <figcaption>The NullPointer troop designs.</figcaption>
       </figure>
+      <figure>
+        <img src="images/troops/null_pointer_troops_drive.webp" alt="Troops in the world.">
+        <figcaption>Troops in the world.</figcaption>
+      </figure>
       <p class="note">The 8 NullPointer family troops (Scamp, Dereference
       Gunner, Dangling Node, Nil Weaver, Safe-Checker, and others) are a
       separate scope decision and are <strong>deferred</strong> — not part of
@@ -200,12 +230,19 @@
   </section>
 
   <!-- GAMEPLAY -->
-  <section id="gameplay" class="section">
+  <section id="gameplay" class="section section-alt">
     <div class="wrap">
-      <h2>The Gameplay</h2>
-      <p class="lede">The core loop, in order: cutscene → explore → fight
-      troops → concept checkpoint → puzzle → timed boss challenge → language
-      boss battle.</p>
+      <p class="kicker">05 — The Gameplay</p>
+      <h2>The loop, in order.</h2>
+      <ol class="loop">
+        <li><strong>Cutscene</strong> — hero and villain exchange warnings in close-up, real 3D.</li>
+        <li><strong>Explore</strong> — the narrator teaches concepts while you fight.</li>
+        <li><strong>Troop combat</strong> — one swing knocks back many enemies, each with its own physics.</li>
+        <li><strong>Checkpoint</strong> — the narrator pauses the world and explains the concept.</li>
+        <li><strong>Puzzle</strong> — solve it to open a gate or drop a boss shield. 20-second quiz gates; fail and the villain lands a death punch.</li>
+        <li><strong>Boss</strong> — slow-motion fatal attacks (every 4th boss attack); deflect inside the window or take 70 damage.</li>
+        <li><strong>Language boss</strong> — defeat it to reach the next kingdom.</li>
+      </ol>
 
       <h3>Troop combat</h3>
       <p>Light/heavy attacks, guard and perfect guard (a 0.15-second window),
@@ -229,6 +266,18 @@
         <figcaption>The narrator scene: the world is frozen mid-battle —
         troops hang in the air — while the narrator explains the concept.</figcaption>
       </figure>
+      <figure>
+        <img src="images/gameplay/gameplay_expectation_14_origin_of_logic_turing.png" alt="The Origin of Logic — Alan Turing.">
+        <figcaption>The Origin of Logic — Alan Turing.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/gameplay/gameplay_expectation_16_loops_hopper.png" alt="Loops — Grace Hopper, 1945.">
+        <figcaption>Loops — Grace Hopper, 1945.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/gameplay/gameplay_expectation_18_history_of_zero_aryabhata.png" alt="The History of Zero — Aryabhata.">
+        <figcaption>The History of Zero — Aryabhata.</figcaption>
+      </figure>
 
       <h3>Quiz gates are timed puzzles</h3>
       <p>A quiz sits in the middle like a puzzle: <strong>20 seconds on the
@@ -241,6 +290,10 @@
         <img src="images/gameplay/gameplay_expectation_12_quiz_time_103_combo.png" alt="Quiz Time — 103 COMBO, the Java class question, and the countdown.">
         <figcaption>Quiz Time: 103 COMBO, the Java class question, and the
         countdown.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/gameplay/gameplay_expectation_10_logic_puzzle.png" alt="A logic puzzle blocks the door.">
+        <figcaption>A logic puzzle blocks the door.</figcaption>
       </figure>
 
       <h3>Bullet time</h3>
@@ -283,9 +336,10 @@
   </section>
 
   <!-- WORLD -->
-  <section id="world" class="section section-alt">
+  <section id="world" class="section">
     <div class="wrap">
-      <h2>The World</h2>
+      <p class="kicker">06 — The World</p>
+      <h2>Ruined. Gothic.<br>Ink-black.</h2>
       <p class="lede">A ruined gothic world in black ink: cracked stone,
       gothic towers, chains, floating islands, grey stormy sky and mist. The
       camera is third-person behind the hero, free 360° orbit — you roam the
@@ -318,11 +372,11 @@
   </section>
 
   <!-- STATUS -->
-  <section id="status" class="section">
+  <section id="status" class="section section-alt">
     <div class="wrap">
-      <h2>Status — honestly</h2>
-      <p class="lede">This is where the game actually is. No hype, no
-      pretending.</p>
+      <p class="kicker">07 — Status</p>
+      <h2>Honestly, where it is.</h2>
+      <p class="lede">No hype, no pretending.</p>
       <div class="two-col">
         <div>
           <h3>Done</h3>
@@ -355,7 +409,8 @@
   <!-- NOTIFY ME -->
   <section id="notify" class="section section-dark">
     <div class="wrap">
-      <h2>Notify Me</h2>
+      <p class="kicker">08 — Notify Me</p>
+      <h2>Be first when it ships.</h2>
       <p class="lede">Want to know when the full game is built? Leave your
       name and email and we will reach out to you when it is ready. No spam,
       no selling your details — one email when the game is out.</p>
@@ -376,7 +431,7 @@
             <option>Ruby</option>
           </select>
         </label>
-        <button class="btn btn-light btn-big" type="submit">Join the wishlist</button>
+        <button class="btn btn-gold btn-big" type="submit">Join the wishlist</button>
       </form>
       <iframe name="wishlist-frame" title="wishlist" style="display:none;"></iframe>
       <p id="wishlist-done" class="note" style="display:none;">You're on the list — we'll email you the moment the full game is built. Thank you.</p>
