@@ -154,10 +154,11 @@ and explains the concept — then the game makes you use it. Historical
 lore gives every concept its origin story, and a concept becomes a level:
 one idea, taught frame by frame, until you can fight with it.
 
-![The Origin of Logic — Alan Turing](images/gameplay/gameplay_expectation_14_origin_of_logic_turing.png)
+![The Origin of Variables — Alan Turing](images/gameplay/gameplay_expectation_15_origin_of_variables_turing.png)
 
-*The Origin of Logic — Alan Turing, 1936. The narrator tells you where an
-idea came from before you fight with it.*
+*The Origin of Variables — Alan Turing, 1936. The narrator tells you where an
+idea came from before you fight with it — here, Turing's universal machine,
+the root of every variable.*
 
 ![Arrays — a concept taught frame by frame](images/gameplay/gameplay_expectation_21_arrays_grid.png)
 
