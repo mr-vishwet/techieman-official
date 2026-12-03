@@ -21,14 +21,7 @@ you fight it.**
 
 ## Watch the introduction video
 
-[![TechieMan — the 60-second introduction video](images/youtube-thumbnail.jpg)](https://youtu.be/Erf3Do1TFRo?si=Tx40Vsd0qZKKTsXT)
-
-*Click the thumbnail to watch it on YouTube.*
-
 ![TechieMan — the 60-second introduction video](assets/launch-video.mp4)
-
-*The full video, right here in the repo (60 MB) — it plays inline once the
-file is in `assets/`.*
 
 The video is the game's thesis in 60 seconds: an ink drop on paper, a hero
 on a cracked road under a crescent moon, the world breaking apart, a 12-hit
