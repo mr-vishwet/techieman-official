@@ -21,9 +21,14 @@ you fight it.**
 
 ## Watch the introduction video
 
+[![TechieMan — the 60-second introduction video](images/youtube-thumbnail.jpg)](https://youtu.be/Erf3Do1TFRo?si=Tx40Vsd0qZKKTsXT)
+
+*Click the thumbnail to watch it on YouTube.*
+
 ![TechieMan — the 60-second introduction video](assets/launch-video.mp4)
 
-▶ **[Watch it on YouTube](https://youtu.be/Erf3Do1TFRo?si=Tx40Vsd0qZKKTsXT)**
+*The full video, right here in the repo (60 MB) — it plays inline once the
+file is in `assets/`.*
 
 *Created with **[Cardboard.ai](https://cardboard.ai)** — an agentic AI video
 editor in the browser.*
