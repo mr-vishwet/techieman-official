@@ -1,5 +1,14 @@
 # TechieMan — Learn to Code by Fighting Code
 
+> **What if every bug you ever hit was a monster — and the only way to
+> beat it was to truly understand it?**
+>
+> What if a `NullPointerException` wasn't an error message, but a cloaked
+> lord standing in your way? What if the only way past him was to learn
+> what null really means — by fighting him?
+>
+> That's the question this game asks. TechieMan is the answer.
+
 **A developer learns programming in arcade mode. Hard concepts are villains.
 Languages are the main bosses. You don't study code to survive this world —
 you fight it.**
