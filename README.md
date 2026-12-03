@@ -30,9 +30,6 @@ you fight it.**
 *The full video, right here in the repo (60 MB) — it plays inline once the
 file is in `assets/`.*
 
-*Created with **[Cardboard.ai](https://cardboard.ai)** — an agentic AI video
-editor in the browser.*
-
 The video is the game's thesis in 60 seconds: an ink drop on paper, a hero
 on a cracked road under a crescent moon, the world breaking apart, a 12-hit
 combo, then NULLPOINTER — a skull-faced monster built from the letters of
@@ -195,7 +192,6 @@ on the website — you never leave the site or fill in a separate form.
 
 ## Credits
 
-- **Introduction video — created with [Cardboard.ai](https://cardboard.ai).**
 - **Gameplay-expectation images** — design references from the "Generate
   Game Scenes" thread, not screenshots of the built game.
 - **TechieMan** — designed and built by Vishwet Nadimetla.
