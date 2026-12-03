@@ -23,6 +23,8 @@ you fight it.**
 
 ![TechieMan — the 60-second introduction video](assets/launch-video.mp4)
 
+▶ **[Watch it on YouTube](REPLACE_WITH_YOUTUBE_URL)**
+
 *Created with **[Cardboard.ai](https://cardboard.ai)** — an agentic AI video
 editor in the browser.*
 
@@ -35,7 +37,7 @@ final boss.** It ends on the 4-hero lineup and the title:
 
 ---
 
-## The idea
+## The Idea
 
 You play **TechieMan**, a developer fighting through the kingdoms of
 programming languages. Every hard concept is a living villain — a
@@ -52,7 +54,7 @@ Kotlin Road Chapter 1.*
 
 ---
 
-## The world
+## Step into the World
 
 A ruined gothic world in black ink: cracked stone, gothic towers, chains,
 floating islands, grey stormy sky and mist. Third-person camera, free 360°
@@ -64,11 +66,9 @@ of ten levels each.
 
 ![The checkpoint road](images/gameplay/gameplay_preview2.png)
 
-![The ruined world](images/gameplay/gameplay_preview3.png)
-
 ---
 
-## The heroes — 8 of them
+## Meet the Heroes
 
 Eight developers, each a proper 3D model (~10k–20k triangles) with 16
 actions and a chest word built into the armour as geometry — never a flat
@@ -87,26 +87,20 @@ logo.
 | **Byte** | HACKER | Exploit Blades (dual) |
 | **Cipher** | ARCHITECT | Glyph Loom |
 
-![The heroes in monochrome with subtle power accents](images/heroes/techieman_8_heroes_monochrome_with_subtle_power_accents.png)
-
 ![TechieMan — detailed reference](images/heroes/techieman_detailed_character_reference.png)
 
-![The four heroines](images/heroes/remaining_four_heroes_mesh_and_asset_turnaround_board.png)
-
-![TechieMan — all 16 actions](images/heroes/techieman_16_action_visual_poster.png)
-
-*Monochrome with subtle power accents — colour only in active effects.*
+*TechieMan: black armour, black cape, solid white CODE, the Codex
+Pen-Staff. Monochrome with subtle power accents — colour only in active
+effects.*
 
 ---
 
-## The villains
+## Meet the Villains
 
 Villains are monstrous, fully-humanoid **letter-built** figures — the text
 IS the character. NULLPOINTER is the model for all of them.
 
 ![The language villains](images/villains/techieman_language_villains_sheet.png)
-
-![Heroes and villains](images/villains/hero_villaians.png)
 
 **Major bosses:** **NULLPOINTER** (Kotlin), **TIMEOUT** (Python — a
 countdown fight), **PYTHON** (final boss of Python — a serpent whose body
@@ -115,11 +109,11 @@ itself). **Section villains (Python):** INDENTATION, THE GIL, NONE.
 
 ![The Null Pointer boss arena](images/gameplay/gameplay_expectation_02_nullpointer_arena.png)
 
-![The Kingdom of Nothing — the first story frame](images/gameplay/gameplay_expectation_20_nullpointer_story_frame1.png)
+*The Null Pointer boss arena — red boss bar, "The Final Compile".*
 
 ---
 
-## The troops — 20 of them
+## Meet the Troops
 
 **Kotlin (5):** NULL Wisp, Elvis Imp, −1 Skitterer, EXCEPTION Brute,
 Lateinit Golem. **Python (15):** IndentationError, NameError, TypeError,
@@ -129,11 +123,9 @@ Decorator, Async/Await.
 
 ![The NullPointer troops](images/troops/nullpointer_troop_design_sheet.png)
 
-![Troops in the world](images/troops/null_pointer_troops_drive.webp)
-
 ---
 
-## The gameplay
+## How It Plays
 
 1. **Cutscene** — hero and villain exchange warnings in close-up, real 3D.
 2. **Explore** — the narrator teaches concepts while you fight.
@@ -149,29 +141,15 @@ Aryabhata). Touch and keyboard/mouse both work; the HUD adjusts per mode.
 
 ![Troop combat — one swing, many enemies](images/gameplay/gameplay_expectation_06_troop_combat_quiz.png)
 
-![The C++ Troop Army](images/gameplay/gameplay_expectation_09_cpp_troop_army.png)
-
 ![The frozen world — the narrator teaches "Compile"](images/gameplay/gameplay_expectation_13_frozen_narrator_compile.png)
-
-![The Origin of Logic — Alan Turing](images/gameplay/gameplay_expectation_14_origin_of_logic_turing.png)
-
-![Loops — Grace Hopper, 1945](images/gameplay/gameplay_expectation_16_loops_hopper.png)
-
-![The History of Zero — Aryabhata](images/gameplay/gameplay_expectation_18_history_of_zero_aryabhata.png)
 
 ![Quiz Time — solve it or take the death punch](images/gameplay/gameplay_expectation_12_quiz_time_103_combo.png)
 
-![A logic puzzle blocks the door](images/gameplay/gameplay_expectation_10_logic_puzzle.png)
-
 ![Slow motion — the fatal attack](images/gameplay/gameplay_expectation_19_stack_overflow_slowmo.png)
-
-![Dialogue — CODE vs NullPointer](images/gameplay/gameplay_expectation_08_dialogue_code_vs_nullpointer.png)
-
-![Arrays — the concept, frame by frame](images/gameplay/gameplay_expectation_21_arrays_grid.png)
 
 ---
 
-## The look
+## The Look
 
 **Ink manga.** Black-and-white with subtle power accents in active effects
 only — green for logic, gold for attacks, red for danger. Letter-built
@@ -179,7 +157,7 @@ characters, dark gothic world, hero always large in frame.
 
 ---
 
-## Status — honestly
+## Status — Honestly
 
 **Done:** 8 heroes + 6 villains + 20 troops (proper `.glb` models);
 Kotlin Road Chapter 1 world; all game systems authored and verified;
@@ -224,4 +202,5 @@ on the website — you never leave the site or fill in a separate form.
 - The promotional website: `index.html` at the root of this repo
   (GitHub Pages: https://mr-vishwet.github.io/techieman-official/).
 - The introduction video: embedded above, in this repo at
-  `assets/launch-video.mp4` (60 MB).
+  `assets/launch-video.mp4` (60 MB) — also on
+  [YouTube](REPLACE_WITH_YOUTUBE_URL).
