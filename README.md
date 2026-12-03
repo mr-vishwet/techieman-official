@@ -92,19 +92,31 @@ effects.*
 
 ## Meet the Villains
 
+The central idea: **every language has its own boss — and its own
+concept-villains and troops.** A villain is never just a monster; it is a
+hard concept made flesh. Each language kingdom has a major boss, section
+villains for its hardest concepts, and troops for its everyday errors —
+and the pattern repeats for every language, so there are far more than
+two or three villains. NULLPOINTER is only one of them — the Kotlin boss,
+and the design model every other villain is built from.
+
 Villains are monstrous, fully-humanoid **letter-built** figures — the text
-IS the character. NULLPOINTER is the model for all of them.
+IS the character.
 
 ![The language villains](images/villains/techieman_language_villains_sheet.png)
 
-**Major bosses:** **NULLPOINTER** (Kotlin), **TIMEOUT** (Python — a
-countdown fight), **PYTHON** (final boss of Python — a serpent whose body
-is the Zen of Python), **KOTLIN** (final boss of Kotlin — the language
-itself). **Section villains (Python):** INDENTATION, THE GIL, NONE.
+**Kotlin:** major boss **NULLPOINTER** (a cloaked lord built from the
+letters of its name); final boss **KOTLIN** — the language itself.
+**Python:** major boss **TIMEOUT** (a countdown fight); final boss
+**PYTHON** (a serpent whose body is the Zen of Python); section villains
+**INDENTATION**, **THE GIL**, **NONE**. **Every other kingdom** — Java,
+C++, Ruby and beyond — has its own major boss, its own concept-villains
+and its own troops the same way.
 
 ![The Null Pointer boss arena](images/gameplay/gameplay_expectation_02_nullpointer_arena.png)
 
-*The Null Pointer boss arena — red boss bar, "The Final Compile".*
+*The Null Pointer boss arena — red boss bar, "The Final Compile". This is
+the Kotlin boss fight; every language has its own.*
 
 ---
 
@@ -114,7 +126,8 @@ itself). **Section villains (Python):** INDENTATION, THE GIL, NONE.
 Lateinit Golem. **Python (15):** IndentationError, NameError, TypeError,
 KeyError, IndexError, ImportError, ZeroDivisionError, AttributeError,
 ValueError, RecursionError, None/NoneType, The GIL, Mutable Default,
-Decorator, Async/Await.
+Decorator, Async/Await. Every language has its own troops the same way —
+the list above is two kingdoms; the roster grows with each one.
 
 ![The NullPointer troops](images/troops/nullpointer_troop_design_sheet.png)
 
@@ -133,6 +146,21 @@ Decorator, Async/Await.
 The world **freezes completely** when the narrator speaks — only hero and
 narrator move. The narrator also tells historical lore (Turing, Hopper,
 Aryabhata). Touch and keyboard/mouse both work; the HUD adjusts per mode.
+
+The game teaches by showing, not telling. The narrator pauses the world
+and explains the concept — then the game makes you use it. Historical
+lore gives every concept its origin story, and a concept becomes a level:
+one idea, taught frame by frame, until you can fight with it.
+
+![The Origin of Logic — Alan Turing](images/gameplay/gameplay_expectation_14_origin_of_logic_turing.png)
+
+*The Origin of Logic — Alan Turing, 1936. The narrator tells you where an
+idea came from before you fight with it.*
+
+![Arrays — a concept taught frame by frame](images/gameplay/gameplay_expectation_21_arrays_grid.png)
+
+*Arrays — one concept, ten frames. `int arr[4] = {10, 20, 30, 40}` and
+what each index holds. This is how a concept becomes a level.*
 
 ![Troop combat — one swing, many enemies](images/gameplay/gameplay_expectation_06_troop_combat_quiz.png)
 
