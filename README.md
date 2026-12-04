@@ -71,7 +71,7 @@ Eight developers, each a proper 3D model (~10k to 20k triangles) with 16
 actions and a chest word built into the armour as geometry, never a flat
 logo.
 
-![The eight heroes](images/heroes/techieman_final_hero_roster_sheet.png)
+![The eight heroes with their weapons](images/heroes/techieman_8_heroes_monochrome_with_subtle_power_accents.png)
 
 | Hero | Chest word | Weapon |
 |---|---|---|
@@ -89,6 +89,12 @@ logo.
 *TechieMan: black armour, black cape, solid white CODE, the Codex
 Pen-Staff. Monochrome with subtle power accents. Colour only in active
 effects.*
+
+![TechieMan's 16 actions](images/heroes/techieman_16_action_visual_poster.png)
+
+*TechieMan's 16 actions: idle, walk, run, jump, fall, light and heavy
+attack, guard, perfect guard, dodge, air attack, hit reaction, knockdown,
+revive, power cast, ultimate. Every hero has the same 16.*
 
 ---
 
