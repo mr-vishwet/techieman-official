@@ -1,4 +1,4 @@
-/* TechieMan — pure monochrome. Black ink, white paper, grey mist.
+/* TechieMan: pure monochrome. Black ink, white paper, grey mist.
    No colour anywhere: the site matches the gameplay exactly. */
 
 * { box-sizing: border-box; }
@@ -16,7 +16,7 @@ img, video { max-width: 100%; height: auto; display: block; }
 a { color: #fff; }
 .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
 
-/* Ink particle canvas — fixed behind everything, physics drift. */
+/* Ink particle canvas: fixed behind everything, physics drift. */
 #ink {
   position: fixed;
   inset: 0;
@@ -126,7 +126,7 @@ h1 .outline {
   to { opacity: 1; transform: translateY(0); }
 }
 
-/* Buttons — monochrome only. */
+/* Buttons: monochrome only. */
 .btn {
   display: inline-block;
   font-weight: 800;
@@ -169,7 +169,7 @@ h1 .outline {
 }
 .fact-label { font-size: 13px; color: #b9b5ac; text-transform: uppercase; letter-spacing: 1px; }
 
-/* Marquee — scrolling names, pure motion. */
+/* Marquee: scrolling names, pure motion. */
 .marquee {
   overflow: hidden;
   border-bottom: 2px solid #fff;
@@ -223,7 +223,7 @@ figure img {
 figure img:hover { transform: scale(1.015); box-shadow: 0 0 0 3px #fff; }
 figcaption { font-size: 14px; color: #b9b5ac; margin-top: 10px; }
 
-/* Scroll reveal — elements rise in as they enter view. */
+/* Scroll reveal: elements rise in as they enter view. */
 .reveal, .card, .gallery figure {
   opacity: 0;
   transform: translateY(28px);
@@ -234,7 +234,7 @@ figcaption { font-size: 14px; color: #b9b5ac; margin-top: 10px; }
   transform: translateY(0);
 }
 
-/* Cards — heroes, villains, bosses. */
+/* Cards: heroes, villains, bosses. */
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -283,7 +283,7 @@ figcaption { font-size: 14px; color: #b9b5ac; margin-top: 10px; }
 .loop li { margin-bottom: 8px; font-size: 17px; color: #d8d8d8; }
 .loop li strong { color: #fff; }
 
-/* Gameplay gallery — the image grid. */
+/* Gameplay gallery: the image grid. */
 .gallery {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
