@@ -356,13 +356,34 @@
   els.forEach(function (el) { io.observe(el); });
 })();
 
-// Wishlist: show the confirmation once the background form posts.
-document.getElementById('wishlist-form').addEventListener('submit', function () {
-  setTimeout(function () {
-    var done = document.getElementById('wishlist-done');
-    if (done) done.style.display = 'block';
-  }, 600);
-});
+// Wishlist: immediate feedback on click, confirmation once the background
+// form posts (the hidden iframe load), and scroll the message into view so
+// it is visible on phones too. Guarded so the iframe's initial blank load
+// does not count as a submission.
+(function () {
+  var form = document.getElementById('wishlist-form');
+  var done = document.getElementById('wishlist-done');
+  var target = document.getElementsByName('wishlist-target')[0];
+  var button = form.querySelector('button[type="submit"]');
+  var submitted = false;
+  var shown = false;
+  function showDone() {
+    if (shown || !done) return;
+    shown = true;
+    done.style.display = 'block';
+    done.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    if (button) { button.disabled = false; button.textContent = "You're on the list"; }
+  }
+  form.addEventListener('submit', function () {
+    if (submitted) return;
+    submitted = true;
+    if (button) { button.disabled = true; button.textContent = 'Sending...'; }
+    setTimeout(showDone, 8000);
+  });
+  if (target) target.addEventListener('load', function () {
+    if (submitted) showDone();
+  });
+})();
 </script>
 </body>
 </html>
