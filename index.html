@@ -15,317 +15,283 @@
 
 <header class="topbar">
   <div class="wrap topbar-in">
-    <a class="brand" href="#page-1" data-page="1">TECHIEMAN</a>
+    <a class="brand" href="#top">TECHIEMAN</a>
     <nav>
-      <a href="#page-4" data-page="4">Heroes</a>
-      <a href="#page-5" data-page="5">Villains</a>
-      <a href="#page-6" data-page="6">Troops</a>
-      <a href="#page-7" data-page="7">Gameplay</a>
-      <a href="#page-8" data-page="8" class="nav-cta">Notify Me</a>
+      <a href="#heroes">Heroes</a>
+      <a href="#villains">Villains</a>
+      <a href="#troops">Troops</a>
+      <a href="#gameplay">Gameplay</a>
+      <a href="#notify" class="nav-cta">Notify Me</a>
     </nav>
   </div>
 </header>
 
-<main class="book" id="book">
-  <!-- PAGE 1: COVER / HERO -->
-  <div class="page active" data-page="1" id="page-1">
-    <div class="page-inner">
-      <section class="hero">
-        <p class="hook">What if every bug you ever hit was a monster, and the
-        only way to beat it was to truly understand it?</p>
-        <h1>LEARN TO CODE<br>BY <span class="outline">FIGHTING</span><br>CONCEPTS OR<br>LANGUAGES.</h1>
-        <p class="tagline">A developer learns programming in arcade mode.
-        Hard concepts are villains. Languages are the main bosses.</p>
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="hook">What if every bug you ever hit was a monster, and the
+      only way to beat it was to truly understand it?</p>
+      <h1>LEARN TO CODE<br>BY <span class="outline">FIGHTING</span><br>CONCEPTS OR<br>LANGUAGES.</h1>
+      <p class="tagline">A developer learns programming in arcade mode.
+      Hard concepts are villains. Languages are the main bosses.</p>
 
-        <div class="video">
-          <span class="burst" aria-hidden="true">12-HIT<br>COMBO!</span>
-          <video controls preload="metadata" src="assets/launch-video.mp4">
-            Your browser does not support the video tag.
-            <a href="assets/launch-video.mp4">Download the introduction video (MP4, 60 MB)</a>
-          </video>
+      <div class="video">
+        <video controls preload="metadata" src="assets/launch-video.mp4">
+          Your browser does not support the video tag.
+          <a href="assets/launch-video.mp4">Download the introduction video (MP4, 60 MB)</a>
+        </video>
+      </div>
+      <p class="video-note">The 60-second introduction video.</p>
+
+      <p class="hero-cta">
+        <a class="btn btn-solid" href="#notify">Notify Me: join the wishlist</a>
+        <a class="btn btn-ghost" href="https://youtu.be/Erf3Do1TFRo?si=Tx40Vsd0qZKKTsXT">▶ Watch on YouTube</a>
+      </p>
+      <p class="hero-foot">In active development. No public playable build
+      yet. The roster, the first world, and the systems are built.</p>
+    </div>
+  </section>
+
+  <!-- FACT BAND -->
+  <section class="facts">
+    <div class="wrap facts-in">
+      <div class="fact"><span class="fact-num">8</span><span class="fact-label">Heroes</span></div>
+      <div class="fact"><span class="fact-num">6</span><span class="fact-label">Villains</span></div>
+      <div class="fact"><span class="fact-num">20</span><span class="fact-label">Troops</span></div>
+      <div class="fact"><span class="fact-num">50 to 60</span><span class="fact-label">Levels / language</span></div>
+      <div class="fact"><span class="fact-num">16</span><span class="fact-label">Actions each</span></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true"><div class="marquee-track">
+    <span>TECHIEMAN</span><span>CODE</span><span>LEARN</span><span>CONQUER</span>
+    <span>NULLPOINTER</span><span>TIMEOUT</span><span>PYTHON</span><span>KOTLIN</span>
+    <span>TECHIEMAN</span><span>CODE</span><span>LEARN</span><span>CONQUER</span>
+    <span>NULLPOINTER</span><span>TIMEOUT</span><span>PYTHON</span><span>KOTLIN</span>
+  </div></div>
+
+  <!-- THE IDEA -->
+  <section id="idea" class="section">
+    <div class="wrap">
+      <p class="kicker">01: The Idea</p>
+      <h2>Code is a world. Bugs are monsters.</h2>
+      <p class="lede">You play TechieMan, a developer fighting through the
+      kingdoms of programming languages. Beat the troops, solve the puzzles,
+      defeat the language's boss, and finally the language itself.</p>
+      <figure class="reveal">
+        <img src="images/gameplay/gameplay_expectation_01_world_map_grid.png" alt="The world map: PYTHON KINGDOM, JAVA FORTRESS, C++ CITADEL, NULL POINTER KINGDOM, RUBY KING. LEARN. FIGHT. CONQUER.">
+        <figcaption>The world map: PYTHON KINGDOM, JAVA FORTRESS, C++ CITADEL,
+        NULL POINTER KINGDOM, RUBY KING. The first playable world is Kotlin
+        Road Chapter 1.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- HEROES -->
+  <section id="heroes" class="section">
+    <div class="wrap">
+      <p class="kicker">02: The Heroes</p>
+      <h2>Eight developers. Eight disciplines.</h2>
+      <p class="lede">Every hero is a proper 3D model (~10k to 20k triangles)
+      with 16 actions, and a chest word built into the armour as geometry,
+      never a flat printed logo.</p>
+      <figure class="reveal">
+        <img src="images/heroes/techieman_8_heroes_monochrome_with_subtle_power_accents.png" alt="The eight heroes with their weapons: TechieMan, Kernel, Coder, Developer, Logic Wizard, Algorithm, Byte, Cipher. Monochrome with subtle power accents.">
+        <figcaption>The eight heroes with their weapons.</figcaption>
+      </figure>
+      <div class="cards">
+        <div class="card"><h3>TechieMan</h3><p class="chest">CODE + LEARN / BUILD / SOLVE</p><p>Codex Pen-Staff. The player.</p></div>
+        <div class="card"><h3>Kernel</h3><p class="chest">GUARDIAN</p><p>Root Shield + Kernel Hammer.</p></div>
+        <div class="card"><h3>Coder</h3><p class="chest">DEBUG</p><p>Breakpoint Rapier.</p></div>
+        <div class="card"><h3>Developer</h3><p class="chest">CODE / LEARN / CONQUER</p><p>Genesis Pen-Staff.</p></div>
+        <div class="card"><h3>Logic Wizard</h3><p class="chest">LOGIC / IF / ELSE</p><p>Branching Wand.</p></div>
+        <div class="card"><h3>Algorithm</h3><p class="chest">ALGO</p><p>Algorithm Bow.</p></div>
+        <div class="card"><h3>Byte</h3><p class="chest">HACKER</p><p>Exploit Blades (dual).</p></div>
+        <div class="card"><h3>Cipher</h3><p class="chest">ARCHITECT</p><p>Glyph Loom.</p></div>
+      </div>
+      <figure class="reveal">
+        <img src="images/heroes/techieman_detailed_character_reference.png" alt="TechieMan in detail: black armour, black cape, solid white CODE, Codex Pen-Staff.">
+        <figcaption>TechieMan in detail: black armour, black cape, solid white
+        CODE, the Codex Pen-Staff.</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="images/heroes/techieman_16_action_visual_poster.png" alt="TechieMan, all 16 actions.">
+        <figcaption>Every hero has the same 16 actions: idle, walk, run,
+        jump, fall, light/heavy attack, guard, perfect guard, dodge, air
+        attack, hit reaction, knockdown, revive, power cast, ultimate.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- VILLAINS + BOSSES -->
+  <section id="villains" class="section">
+    <div class="wrap">
+      <p class="kicker">03: The Villains &amp; Bosses</p>
+      <h2>The text is the character.</h2>
+      <p class="lede">Every language has its own boss, and its own
+      concept-villains and troops. A villain is a hard concept made flesh.
+      NULLPOINTER is only one of them, the Kotlin boss, and the model every
+      other villain is built from.</p>
+      <figure class="reveal">
+        <img src="images/villains/techieman_language_villains_sheet.png" alt="The language villains.">
+        <figcaption>The language villains.</figcaption>
+      </figure>
+      <div class="cards">
+        <div class="card boss"><h3>NULLPOINTER</h3><p class="chest">Major boss of Kotlin</p><p>A cloaked lord built from the letters of its name.</p></div>
+        <div class="card boss"><h3>TIMEOUT</h3><p class="chest">Major boss of Python</p><p>A countdown fight: “I can wait as long as it takes.”</p></div>
+        <div class="card boss"><h3>PYTHON</h3><p class="chest">Final boss of Python</p><p>A serpent whose body is the Zen of Python; each Zen line is an attack.</p></div>
+        <div class="card boss"><h3>KOTLIN</h3><p class="chest">Final boss of Kotlin</p><p>The language itself. Very cruel.</p></div>
+      </div>
+      <p class="lede">Section villains (Python): INDENTATION, THE GIL, NONE.
+      Every other kingdom, Java, C++, Ruby and beyond, has its own major
+      boss and concept-villains the same way.</p>
+      <figure class="reveal">
+        <img src="images/gameplay/gameplay_expectation_02_nullpointer_arena.png" alt="The Null Pointer boss arena.">
+        <figcaption>The Null Pointer boss arena: the Kotlin boss fight.</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="images/gameplay/gameplay_expectation_05_nullpointer_castle.png" alt="The NullPointer castle.">
+        <figcaption>The NullPointer castle.</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="images/gameplay/gameplay_expectation_04_nullpointer_portal.png" alt="The NullPointer portal.">
+        <figcaption>The NullPointer portal.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- TROOPS -->
+  <section id="troops" class="section">
+    <div class="wrap">
+      <p class="kicker">04: The Troops</p>
+      <h2>Twenty troops. One swing, many enemies.</h2>
+      <p class="lede">Every language has its own troops. Each is a proper 3D
+      model with the same 16 actions and the same letter-built rule.</p>
+      <figure class="reveal">
+        <img src="images/troops/nullpointer_troop_design_sheet.png" alt="The NullPointer troop designs.">
+        <figcaption>The NullPointer troop designs.</figcaption>
+      </figure>
+      <div class="troop-lists">
+        <div>
+          <h3>Kotlin: 5</h3>
+          <p>NULL Wisp · Elvis Imp · −1 Skitterer · EXCEPTION Brute ·
+          Lateinit Golem</p>
         </div>
-        <p class="video-note">The 60-second introduction video.</p>
-
-        <p class="hero-cta">
-          <a class="btn btn-solid" href="#page-8" data-page="8">Notify Me: join the wishlist</a>
-          <a class="btn btn-ghost" href="https://youtu.be/Erf3Do1TFRo?si=Tx40Vsd0qZKKTsXT">▶ Watch on YouTube</a>
-        </p>
-        <p class="hero-foot">In active development. No public playable build
-        yet. The roster, the first world, and the systems are built.</p>
-      </section>
-      <p class="folio">TECHIMAN · PAGE 1 OF 9</p>
-    </div>
-  </div>
-
-  <!-- PAGE 2: FACTS + MARQUEE -->
-  <div class="page after" data-page="2" id="page-2">
-    <div class="page-inner">
-      <section class="facts">
-        <div class="facts-in">
-          <div class="fact"><span class="fact-num">8</span><span class="fact-label">Heroes</span></div>
-          <div class="fact"><span class="fact-num">6</span><span class="fact-label">Villains</span></div>
-          <div class="fact"><span class="fact-num">20</span><span class="fact-label">Troops</span></div>
-          <div class="fact"><span class="fact-num">50 to 60</span><span class="fact-label">Levels / language</span></div>
-          <div class="fact"><span class="fact-num">16</span><span class="fact-label">Actions each</span></div>
+        <div>
+          <h3>Python: 15</h3>
+          <p>IndentationError · NameError · TypeError · KeyError · IndexError ·
+          ImportError · ZeroDivisionError · AttributeError · ValueError ·
+          RecursionError · None / NoneType · The GIL · Mutable Default ·
+          Decorator · Async / Await</p>
         </div>
-      </section>
-      <div class="marquee" aria-hidden="true"><div class="marquee-track">
-        <span>TECHIMAN</span><span>CODE</span><span>LEARN</span><span>CONQUER</span>
-        <span>NULLPOINTER</span><span>TIMEOUT</span><span>PYTHON</span><span>KOTLIN</span>
-        <span>TECHIMAN</span><span>CODE</span><span>LEARN</span><span>CONQUER</span>
-        <span>NULLPOINTER</span><span>TIMEOUT</span><span>PYTHON</span><span>KOTLIN</span>
-      </div></div>
-      <p class="folio">TECHIMAN · PAGE 2 OF 9</p>
+      </div>
+      <figure class="reveal">
+        <img src="images/gameplay/gameplay_expectation_09_cpp_troop_army.png" alt="The C++ troop army.">
+        <figcaption>The C++ troop army. Every language fields its own.</figcaption>
+      </figure>
     </div>
-  </div>
+  </section>
 
-  <!-- PAGE 3: THE IDEA -->
-  <div class="page after" data-page="3" id="page-3">
-    <div class="page-inner">
-      <section id="idea" class="section">
-        <p class="kicker">01: The Idea</p>
-        <h2>Code is a world. Bugs are monsters.</h2>
-        <p class="lede">You play TechieMan, a developer fighting through the
-        kingdoms of programming languages. Beat the troops, solve the puzzles,
-        defeat the language's boss, and finally the language itself.</p>
-        <figure class="reveal">
-          <img src="images/gameplay/gameplay_expectation_01_world_map_grid.png" alt="The world map: PYTHON KINGDOM, JAVA FORTRESS, C++ CITADEL, NULL POINTER KINGDOM, RUBY KING. LEARN. FIGHT. CONQUER.">
-          <figcaption>The world map: PYTHON KINGDOM, JAVA FORTRESS, C++ CITADEL,
-          NULL POINTER KINGDOM, RUBY KING. The first playable world is Kotlin
-          Road Chapter 1.</figcaption>
-        </figure>
-      </section>
-      <p class="folio">TECHIMAN · PAGE 3 OF 9</p>
+  <!-- GAMEPLAY -->
+  <section id="gameplay" class="section">
+    <div class="wrap">
+      <p class="kicker">05: The Gameplay</p>
+      <h2>The loop, in order.</h2>
+      <ol class="loop">
+        <li><strong>Cutscene</strong>: hero and villain exchange warnings.</li>
+        <li><strong>Explore</strong>: the narrator teaches while you fight.</li>
+        <li><strong>Troop combat</strong>: one swing knocks back many.</li>
+        <li><strong>Checkpoint</strong>: the narrator pauses and explains.</li>
+        <li><strong>Puzzle</strong>: solve it to open a gate or drop a shield.</li>
+        <li><strong>Boss</strong>: slow-motion fatal attacks; deflect in the window.</li>
+        <li><strong>Language boss</strong>: defeat it, reach the next kingdom.</li>
+      </ol>
+      <p class="lede">The world freezes completely when the narrator speaks.
+      only hero and narrator move. The narrator teaches, never quizzes, and
+      tells historical lore, so every concept has an origin story.</p>
+
+      <div class="gallery">
+        <figure class="reveal"><img src="images/gameplay/gameplay_expectation_06_troop_combat_quiz.png" alt="Troop combat: a sword arc hitting many troops at once."><figcaption>Troop combat</figcaption></figure>
+        <figure class="reveal"><img src="images/gameplay/gameplay_expectation_13_frozen_narrator_compile.png" alt="The frozen world: the narrator teaches Compile."><figcaption>The narrator freezes the world</figcaption></figure>
+        <figure class="reveal"><img src="images/gameplay/gameplay_expectation_12_quiz_time_103_combo.png" alt="Quiz Time: 103 COMBO, the Java class question, and the countdown."><figcaption>Quiz Time</figcaption></figure>
+        <figure class="reveal"><img src="images/gameplay/gameplay_expectation_19_stack_overflow_slowmo.png" alt="Slow motion: the fatal attack."><figcaption>Slow motion: the fatal attack</figcaption></figure>
+        <figure class="reveal"><img src="images/gameplay/gameplay_expectation_14_origin_of_logic_turing.png" alt="The Origin of Logic, Alan Turing."><figcaption>The Origin of Logic, Turing</figcaption></figure>
+        <figure class="reveal"><img src="images/gameplay/gameplay_expectation_15_origin_of_variables_turing.png" alt="The Origin of Variables, Turing."><figcaption>Origin of Variables, Turing</figcaption></figure>
+        <figure class="reveal"><img src="images/gameplay/gameplay_expectation_16_loops_hopper.png" alt="Loops: Grace Hopper, 1945."><figcaption>Loops: Hopper</figcaption></figure>
+        <figure class="reveal"><img src="images/gameplay/gameplay_expectation_18_history_of_zero_aryabhata.png" alt="The History of Zero: Aryabhata."><figcaption>History of Zero: Aryabhata</figcaption></figure>
+        <figure class="reveal"><img src="images/gameplay/gameplay_expectation_17_recursion.png" alt="Recursion."><figcaption>Recursion</figcaption></figure>
+        <figure class="reveal"><img src="images/gameplay/gameplay_expectation_21_arrays_grid.png" alt="Arrays: a concept taught frame by frame."><figcaption>Arrays: a concept, frame by frame</figcaption></figure>
+        <figure class="reveal"><img src="images/gameplay/gameplay_expectation_07_cinematic_grid.png" alt="Cinematic frames."><figcaption>Cinematics</figcaption></figure>
+        <figure class="reveal"><img src="images/gameplay/gameplay_expectation_08_dialogue_code_vs_nullpointer.png" alt="Dialogue: CODE vs NullPointer."><figcaption>Dialogue: CODE vs NullPointer</figcaption></figure>
+        <figure class="reveal"><img src="images/gameplay/gameplay_expectation_10_logic_puzzle.png" alt="A logic puzzle blocks the door."><figcaption>Logic puzzle</figcaption></figure>
+        <figure class="reveal"><img src="images/gameplay/gameplay_expectation_11_portal_skill_list.png" alt="Portal skill list."><figcaption>Portal skill list</figcaption></figure>
+        <figure class="reveal"><img src="images/gameplay/gameplay_expectation_20_nullpointer_story_frame1.png" alt="NullPointer story frame 1: The Kingdom of Nothing."><figcaption>The Kingdom of Nothing</figcaption></figure>
+        <figure class="reveal"><img src="images/gameplay/gameplay_expectation_03_python_castle.png" alt="The Python castle."><figcaption>The Python castle</figcaption></figure>
+        <figure class="reveal"><img src="images/gameplay/gameplay_preview1.png" alt="The dark gothic world: Kotlin Road."><figcaption>The dark gothic world</figcaption></figure>
+        <figure class="reveal"><img src="images/gameplay/gameplay_preview2.png" alt="The checkpoint road."><figcaption>The checkpoint road</figcaption></figure>
+        <figure class="reveal"><img src="images/gameplay/gameplay_preview3.png" alt="The ruined world."><figcaption>The ruined world</figcaption></figure>
+      </div>
+      <p class="lede">Touch and keyboard/mouse both work; the HUD adjusts per
+      mode. A ruined gothic world in black ink: cracked stone, gothic towers,
+      chains, floating islands, grey stormy sky and mist. Third-person camera,
+      free 360° orbit.</p>
     </div>
-  </div>
+  </section>
 
-  <!-- PAGE 4: HEROES -->
-  <div class="page after" data-page="4" id="page-4">
-    <div class="page-inner">
-      <section id="heroes" class="section">
-        <p class="kicker">02: The Heroes</p>
-        <h2>Eight developers. Eight disciplines.</h2>
-        <p class="lede">Every hero is a proper 3D model (~10k to 20k triangles)
-        with 16 actions, and a chest word built into the armour as geometry,
-        never a flat printed logo.</p>
-        <figure class="reveal">
-          <img src="images/heroes/techieman_8_heroes_monochrome_with_subtle_power_accents.png" alt="The eight heroes with their weapons: TechieMan, Kernel, Coder, Developer, Logic Wizard, Algorithm, Byte, Cipher. Monochrome with subtle power accents.">
-          <figcaption>The eight heroes with their weapons.</figcaption>
-        </figure>
-        <div class="cards">
-          <div class="card"><h3>TechieMan</h3><p class="chest">CODE + LEARN / BUILD / SOLVE</p><p>Codex Pen-Staff. The player.</p></div>
-          <div class="card"><h3>Kernel</h3><p class="chest">GUARDIAN</p><p>Root Shield + Kernel Hammer.</p></div>
-          <div class="card"><h3>Coder</h3><p class="chest">DEBUG</p><p>Breakpoint Rapier.</p></div>
-          <div class="card"><h3>Developer</h3><p class="chest">CODE / LEARN / CONQUER</p><p>Genesis Pen-Staff.</p></div>
-          <div class="card"><h3>Logic Wizard</h3><p class="chest">LOGIC / IF / ELSE</p><p>Branching Wand.</p></div>
-          <div class="card"><h3>Algorithm</h3><p class="chest">ALGO</p><p>Algorithm Bow.</p></div>
-          <div class="card"><h3>Byte</h3><p class="chest">HACKER</p><p>Exploit Blades (dual).</p></div>
-          <div class="card"><h3>Cipher</h3><p class="chest">ARCHITECT</p><p>Glyph Loom.</p></div>
-        </div>
-        <figure class="reveal">
-          <img src="images/heroes/techieman_detailed_character_reference.png" alt="TechieMan in detail: black armour, black cape, solid white CODE, Codex Pen-Staff.">
-          <figcaption>TechieMan in detail: black armour, black cape, solid white
-          CODE, the Codex Pen-Staff.</figcaption>
-        </figure>
-        <figure class="reveal">
-          <img src="images/heroes/techieman_16_action_visual_poster.png" alt="TechieMan, all 16 actions.">
-          <figcaption>Every hero has the same 16 actions: idle, walk, run,
-          jump, fall, light/heavy attack, guard, perfect guard, dodge, air
-          attack, hit reaction, knockdown, revive, power cast, ultimate.</figcaption>
-        </figure>
-      </section>
-      <p class="folio">TECHIMAN · PAGE 4 OF 9</p>
+  <!-- STATUS -->
+  <section class="section">
+    <div class="wrap">
+      <p class="kicker">06: Status</p>
+      <h2>Honestly, where it is.</h2>
+      <p class="lede"><strong>Done:</strong> 8 heroes + 6 villains + 20 troops;
+      Kotlin Road Chapter 1 world; all systems authored and verified; core loop
+      proven in playtests. <strong>Not yet:</strong> build r14 (compile passed,
+      link interrupted. Re-run needed; current build is r13); boss deflect
+      not yet proven; no audio assets; no public build, no release date. The
+      game is real and the core loop plays, but it is not finished, and this
+      page will say so until it is.</p>
     </div>
-  </div>
+  </section>
 
-  <!-- PAGE 5: VILLAINS + BOSSES -->
-  <div class="page after" data-page="5" id="page-5">
-    <div class="page-inner">
-      <section id="villains" class="section">
-        <p class="kicker">03: The Villains &amp; Bosses</p>
-        <h2>The text is the character.</h2>
-        <p class="lede">Every language has its own boss, and its own
-        concept-villains and troops. A villain is a hard concept made flesh.
-        NULLPOINTER is only one of them, the Kotlin boss, and the model every
-        other villain is built from.</p>
-        <figure class="reveal">
-          <img src="images/villains/techieman_language_villains_sheet.png" alt="The language villains.">
-          <figcaption>The language villains.</figcaption>
-        </figure>
-        <div class="cards">
-          <div class="card boss"><h3>NULLPOINTER</h3><p class="chest">Major boss of Kotlin</p><p>A cloaked lord built from the letters of its name.</p></div>
-          <div class="card boss"><h3>TIMEOUT</h3><p class="chest">Major boss of Python</p><p>A countdown fight: “I can wait as long as it takes.”</p></div>
-          <div class="card boss"><h3>PYTHON</h3><p class="chest">Final boss of Python</p><p>A serpent whose body is the Zen of Python; each Zen line is an attack.</p></div>
-          <div class="card boss"><h3>KOTLIN</h3><p class="chest">Final boss of Kotlin</p><p>The language itself. Very cruel.</p></div>
-        </div>
-        <p class="lede">Section villains (Python): INDENTATION, THE GIL, NONE.
-        Every other kingdom, Java, C++, Ruby and beyond, has its own major
-        boss and concept-villains the same way.</p>
-        <figure class="reveal">
-          <img src="images/gameplay/gameplay_expectation_02_nullpointer_arena.png" alt="The Null Pointer boss arena.">
-          <figcaption>The Null Pointer boss arena: the Kotlin boss fight.</figcaption>
-        </figure>
-        <figure class="reveal">
-          <img src="images/gameplay/gameplay_expectation_05_nullpointer_castle.png" alt="The NullPointer castle.">
-          <figcaption>The NullPointer castle.</figcaption>
-        </figure>
-        <figure class="reveal">
-          <img src="images/gameplay/gameplay_expectation_04_nullpointer_portal.png" alt="The NullPointer portal.">
-          <figcaption>The NullPointer portal.</figcaption>
-        </figure>
-      </section>
-      <p class="folio">TECHIMAN · PAGE 5 OF 9</p>
+  <!-- NOTIFY -->
+  <section id="notify" class="section">
+    <div class="wrap">
+      <p class="kicker">07: Notify Me</p>
+      <h2>Be first when it ships.</h2>
+      <p class="lede">Leave your name and email and we will reach out when the
+      full game is built. One email when it is out, no spam.</p>
+      <form id="wishlist-form" action="REPLACE_WITH_FORM_ACTION" method="POST" target="wishlist-target">
+        <label class="field">Your name
+          <input type="text" name="entry.REPLACE_WITH_NAME_ENTRY" required autocomplete="name" placeholder="Your name">
+        </label>
+        <label class="field">Your email
+          <input type="email" name="entry.REPLACE_WITH_EMAIL_ENTRY" required autocomplete="email" placeholder="you@example.com">
+        </label>
+        <button class="btn btn-solid" type="submit">Notify Me</button>
+      </form>
+      <iframe name="wishlist-target" style="display:none;" title="Wishlist submission"></iframe>
+      <p id="wishlist-done" class="note" style="display:none;">You're on the list. We'll email you the moment the full game is built. Thank you.</p>
+      <p class="note">Your details go straight to the developer's private
+      list, submitted in the background, so you never leave this page. One
+      email when the game is out, no spam, no selling your details.</p>
     </div>
-  </div>
-
-  <!-- PAGE 6: TROOPS -->
-  <div class="page after" data-page="6" id="page-6">
-    <div class="page-inner">
-      <section id="troops" class="section">
-        <p class="kicker">04: The Troops</p>
-        <h2>Twenty troops. One swing, many enemies.</h2>
-        <p class="lede">Every language has its own troops. Each is a proper 3D
-        model with the same 16 actions and the same letter-built rule.</p>
-        <figure class="reveal">
-          <img src="images/troops/nullpointer_troop_design_sheet.png" alt="The NullPointer troop designs.">
-          <figcaption>The NullPointer troop designs.</figcaption>
-        </figure>
-        <div class="troop-lists">
-          <div>
-            <h3>Kotlin: 5</h3>
-            <p>NULL Wisp · Elvis Imp · −1 Skitterer · EXCEPTION Brute ·
-            Lateinit Golem</p>
-          </div>
-          <div>
-            <h3>Python: 15</h3>
-            <p>IndentationError · NameError · TypeError · KeyError · IndexError ·
-            ImportError · ZeroDivisionError · AttributeError · ValueError ·
-            RecursionError · None / NoneType · The GIL · Mutable Default ·
-            Decorator · Async / Await</p>
-          </div>
-        </div>
-        <figure class="reveal">
-          <img src="images/gameplay/gameplay_expectation_09_cpp_troop_army.png" alt="The C++ troop army.">
-          <figcaption>The C++ troop army. Every language fields its own.</figcaption>
-        </figure>
-      </section>
-      <p class="folio">TECHIMAN · PAGE 6 OF 9</p>
-    </div>
-  </div>
-
-  <!-- PAGE 7: GAMEPLAY -->
-  <div class="page after" data-page="7" id="page-7">
-    <div class="page-inner">
-      <section id="gameplay" class="section">
-        <p class="kicker">05: The Gameplay</p>
-        <h2>The loop, in order.</h2>
-        <ol class="loop">
-          <li><strong>Cutscene</strong>: hero and villain exchange warnings.</li>
-          <li><strong>Explore</strong>: the narrator teaches while you fight.</li>
-          <li><strong>Troop combat</strong>: one swing knocks back many.</li>
-          <li><strong>Checkpoint</strong>: the narrator pauses and explains.</li>
-          <li><strong>Puzzle</strong>: solve it to open a gate or drop a shield.</li>
-          <li><strong>Boss</strong>: slow-motion fatal attacks; deflect in the window.</li>
-          <li><strong>Language boss</strong>: defeat it, reach the next kingdom.</li>
-        </ol>
-        <p class="lede">The world freezes completely when the narrator speaks.
-        only hero and narrator move. The narrator teaches, never quizzes, and
-        tells historical lore, so every concept has an origin story.</p>
-
-        <div class="gallery">
-          <figure class="reveal"><img src="images/gameplay/gameplay_expectation_06_troop_combat_quiz.png" alt="Troop combat: a sword arc hitting many troops at once."><figcaption>Troop combat</figcaption></figure>
-          <figure class="reveal"><img src="images/gameplay/gameplay_expectation_13_frozen_narrator_compile.png" alt="The frozen world: the narrator teaches Compile."><figcaption>The narrator freezes the world</figcaption></figure>
-          <figure class="reveal"><img src="images/gameplay/gameplay_expectation_12_quiz_time_103_combo.png" alt="Quiz Time: 103 COMBO, the Java class question, and the countdown."><figcaption>Quiz Time</figcaption></figure>
-          <figure class="reveal"><img src="images/gameplay/gameplay_expectation_19_stack_overflow_slowmo.png" alt="Slow motion: the fatal attack."><figcaption>Slow motion: the fatal attack</figcaption></figure>
-          <figure class="reveal"><img src="images/gameplay/gameplay_expectation_14_origin_of_logic_turing.png" alt="The Origin of Logic, Alan Turing."><figcaption>The Origin of Logic, Turing</figcaption></figure>
-          <figure class="reveal"><img src="images/gameplay/gameplay_expectation_15_origin_of_variables_turing.png" alt="The Origin of Variables, Turing."><figcaption>Origin of Variables, Turing</figcaption></figure>
-          <figure class="reveal"><img src="images/gameplay/gameplay_expectation_16_loops_hopper.png" alt="Loops: Grace Hopper, 1945."><figcaption>Loops: Hopper</figcaption></figure>
-          <figure class="reveal"><img src="images/gameplay/gameplay_expectation_18_history_of_zero_aryabhata.png" alt="The History of Zero: Aryabhata."><figcaption>History of Zero: Aryabhata</figcaption></figure>
-          <figure class="reveal"><img src="images/gameplay/gameplay_expectation_17_recursion.png" alt="Recursion."><figcaption>Recursion</figcaption></figure>
-          <figure class="reveal"><img src="images/gameplay/gameplay_expectation_21_arrays_grid.png" alt="Arrays: a concept taught frame by frame."><figcaption>Arrays: a concept, frame by frame</figcaption></figure>
-          <figure class="reveal"><img src="images/gameplay/gameplay_expectation_07_cinematic_grid.png" alt="Cinematic frames."><figcaption>Cinematics</figcaption></figure>
-          <figure class="reveal"><img src="images/gameplay/gameplay_expectation_08_dialogue_code_vs_nullpointer.png" alt="Dialogue: CODE vs NullPointer."><figcaption>Dialogue: CODE vs NullPointer</figcaption></figure>
-          <figure class="reveal"><img src="images/gameplay/gameplay_expectation_10_logic_puzzle.png" alt="A logic puzzle blocks the door."><figcaption>Logic puzzle</figcaption></figure>
-          <figure class="reveal"><img src="images/gameplay/gameplay_expectation_11_portal_skill_list.png" alt="Portal skill list."><figcaption>Portal skill list</figcaption></figure>
-          <figure class="reveal"><img src="images/gameplay/gameplay_expectation_20_nullpointer_story_frame1.png" alt="NullPointer story frame 1: The Kingdom of Nothing."><figcaption>The Kingdom of Nothing</figcaption></figure>
-          <figure class="reveal"><img src="images/gameplay/gameplay_expectation_03_python_castle.png" alt="The Python castle."><figcaption>The Python castle</figcaption></figure>
-          <figure class="reveal"><img src="images/gameplay/gameplay_preview1.png" alt="The dark gothic world: Kotlin Road."><figcaption>The dark gothic world</figcaption></figure>
-          <figure class="reveal"><img src="images/gameplay/gameplay_preview2.png" alt="The checkpoint road."><figcaption>The checkpoint road</figcaption></figure>
-          <figure class="reveal"><img src="images/gameplay/gameplay_preview3.png" alt="The ruined world."><figcaption>The ruined world</figcaption></figure>
-        </div>
-        <p class="lede">Touch and keyboard/mouse both work; the HUD adjusts per
-        mode. A ruined gothic world in black ink: cracked stone, gothic towers,
-        chains, floating islands, grey stormy sky and mist. Third-person camera,
-        free 360° orbit.</p>
-      </section>
-      <p class="folio">TECHIMAN · PAGE 7 OF 9</p>
-    </div>
-  </div>
-
-  <!-- PAGE 8: STATUS + NOTIFY -->
-  <div class="page after" data-page="8" id="page-8">
-    <div class="page-inner">
-      <section class="section">
-        <p class="kicker">06: Status</p>
-        <h2>Honestly, where it is.</h2>
-        <p class="lede"><strong>Done:</strong> 8 heroes + 6 villains + 20 troops;
-        Kotlin Road Chapter 1 world; all systems authored and verified; core loop
-        proven in playtests. <strong>Not yet:</strong> build r14 (compile passed,
-        link interrupted. Re-run needed; current build is r13); boss deflect
-        not yet proven; no audio assets; no public build, no release date. The
-        game is real and the core loop plays, but it is not finished, and this
-        page will say so until it is.</p>
-      </section>
-      <section id="notify" class="section">
-        <p class="kicker">07: Notify Me</p>
-        <h2>Be first when it ships.</h2>
-        <p class="lede">Leave your name and email and we will reach out when the
-        full game is built. One email when it is out, no spam.</p>
-        <form id="wishlist-form" action="REPLACE_WITH_FORM_ACTION" method="POST" target="wishlist-target">
-          <label class="field">Your name
-            <input type="text" name="entry.REPLACE_WITH_NAME_ENTRY" required autocomplete="name" placeholder="Your name">
-          </label>
-          <label class="field">Your email
-            <input type="email" name="entry.REPLACE_WITH_EMAIL_ENTRY" required autocomplete="email" placeholder="you@example.com">
-          </label>
-          <button class="btn btn-solid" type="submit">Notify Me</button>
-        </form>
-        <iframe name="wishlist-target" style="display:none;" title="Wishlist submission"></iframe>
-        <p id="wishlist-done" class="note" style="display:none;">You're on the list. We'll email you the moment the full game is built. Thank you.</p>
-        <p class="note">Your details go straight to the developer's private
-        list, submitted in the background, so you never leave this page. One
-        email when the game is out, no spam, no selling your details.</p>
-      </section>
-      <p class="folio">TECHIMAN · PAGE 8 OF 9</p>
-    </div>
-  </div>
-
-  <!-- PAGE 9: BACK COVER -->
-  <div class="page after backcover" data-page="9" id="page-9">
-    <div class="page-inner">
-      <footer>
-        <p><strong>TechieMan</strong>: Code · Learn · Conquer. Learn everything
-        with Techie.</p>
-        <p>Gameplay images are design references, not screenshots of the built
-        game. The in-game world is Kotlin Road Chapter 1; the playable build is r13.</p>
-        <p>Designed and built by Vishwet Nadimetla. The source code lives in a
-        private repository while the game is in active development.</p>
-        <p><a href="https://github.com/mr-vishwet/techieman-official">The game on GitHub</a> ·
-        <a href="https://youtu.be/Erf3Do1TFRo?si=Tx40Vsd0qZKKTsXT">Watch the introduction video on YouTube</a></p>
-      </footer>
-      <p class="folio">TECHIMAN · PAGE 9 OF 9 · THE END</p>
-    </div>
-  </div>
+  </section>
 </main>
 
-<div class="bookbar">
-  <div class="wrap bookbar-in">
-    <button id="prev-btn" class="book-btn" type="button">← Prev</button>
-    <span id="page-now" class="folio-bar">PAGE 1 OF 9</span>
-    <button id="next-btn" class="book-btn" type="button">Next →</button>
-    <button id="sound-btn" class="book-btn sound-btn" type="button" aria-pressed="true">Sound: On</button>
+<footer>
+  <div class="wrap">
+    <p><strong>TechieMan</strong>: Code · Learn · Conquer. Learn everything
+    with Techie.</p>
+    <p>Gameplay images are design references, not screenshots of the built
+    game. The in-game world is Kotlin Road Chapter 1; the playable build is r13.</p>
+    <p>Designed and built by Vishwet Nadimetla. The source code lives in a
+    private repository while the game is in active development.</p>
+    <p><a href="https://github.com/mr-vishwet/techieman-official">The game on GitHub</a> ·
+    <a href="https://youtu.be/Erf3Do1TFRo?si=Tx40Vsd0qZKKTsXT">Watch the introduction video on YouTube</a></p>
   </div>
-</div>
+</footer>
 
 <script>
 // Ink particles: drifting, falling, physics-like (gravity + sway).
@@ -375,177 +341,19 @@
   tick();
 })();
 
-// Book engine: one page at a time, flip on scroll, keys, swipe, buttons.
+// Scroll reveal: figures and cards rise in as they enter view.
 (function () {
-  var book = document.getElementById('book');
-  var pages = Array.prototype.slice.call(document.querySelectorAll('.page'));
-  var total = pages.length;
-  var current = 0;
-  var flipping = false;
-  var lastTurn = 0;
-  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var FLIP_MS = reduceMotion ? 0 : 750;
-  var nowEl = document.getElementById('page-now');
-  var prevBtn = document.getElementById('prev-btn');
-  var nextBtn = document.getElementById('next-btn');
-  var soundBtn = document.getElementById('sound-btn');
-  var soundOn = true;
-  var audioCtx = null;
-
-  function paperSound() {
-    if (!soundOn) return;
-    try {
-      var AC = window.AudioContext || window.webkitAudioContext;
-      if (!AC) return;
-      audioCtx = audioCtx || new AC();
-      if (audioCtx.state === 'suspended') audioCtx.resume();
-      var dur = 0.45, sr = audioCtx.sampleRate;
-      var buf = audioCtx.createBuffer(1, Math.floor(sr * dur), sr);
-      var d = buf.getChannelData(0);
-      for (var i = 0; i < d.length; i++) {
-        var t = i / sr;
-        var env = Math.min(1, t / 0.03) * Math.pow(1 - t / dur, 2.2);
-        d[i] = (Math.random() * 2 - 1) * env * 0.5;
-      }
-      var src = audioCtx.createBufferSource();
-      src.buffer = buf;
-      var bp = audioCtx.createBiquadFilter();
-      bp.type = 'bandpass'; bp.frequency.value = 1800; bp.Q.value = 0.8;
-      var g = audioCtx.createGain(); g.gain.value = 0.5;
-      src.connect(bp); bp.connect(g); g.connect(audioCtx.destination);
-      src.start();
-      var t0 = audioCtx.currentTime + 0.32;
-      var o = audioCtx.createOscillator();
-      o.type = 'sine';
-      o.frequency.setValueAtTime(140, t0);
-      o.frequency.exponentialRampToValueAtTime(55, t0 + 0.13);
-      var og = audioCtx.createGain();
-      og.gain.setValueAtTime(0.0001, t0);
-      og.gain.exponentialRampToValueAtTime(0.25, t0 + 0.02);
-      og.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.13);
-      o.connect(og); og.connect(audioCtx.destination);
-      o.start(t0); o.stop(t0 + 0.14);
-    } catch (e) { /* sound is a bonus, never a blocker */ }
+  var els = document.querySelectorAll('.reveal, .card, .gallery figure');
+  if (!('IntersectionObserver' in window)) {
+    els.forEach(function (el) { el.classList.add('in'); });
+    return;
   }
-
-  function reveal(page) {
-    var els = page.querySelectorAll('.reveal, .card, .gallery figure');
-    els.forEach(function (el, i) {
-      setTimeout(function () { el.classList.add('in'); }, reduceMotion ? 0 : i * 60);
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
     });
-  }
-
-  function goTo(n, silent) {
-    n = Math.max(0, Math.min(total - 1, n));
-    if (n === current && !silent) return;
-    var dir = n > current ? 1 : -1;
-    var prev = pages[current];
-    var next = pages[n];
-    current = n;
-    flipping = true;
-    lastTurn = Date.now();
-    pages.forEach(function (p, i) {
-      p.classList.remove('active', 'before', 'after');
-      if (i < n) p.classList.add('before');
-      else if (i > n) p.classList.add('after');
-      else p.classList.add('active');
-    });
-    if (dir !== 0 && !silent) paperSound();
-    nowEl.textContent = 'PAGE ' + (n + 1) + ' OF ' + total;
-    prevBtn.disabled = (n === 0);
-    nextBtn.disabled = (n === total - 1);
-    reveal(next);
-    try { history.replaceState(null, '', '#page-' + (n + 1)); } catch (e) {}
-    setTimeout(function () { flipping = false; }, FLIP_MS + 60);
-  }
-
-  function atTop(el) { return el.scrollTop <= 0; }
-  function atBottom(el) { return el.scrollTop + el.clientHeight >= el.scrollHeight - 2; }
-
-  window.addEventListener('wheel', function (e) {
-    if (flipping || Date.now() - lastTurn < 850) { e.preventDefault(); return; }
-    var page = pages[current];
-    if (e.deltaY > 0) {
-      if (atBottom(page)) { e.preventDefault(); goTo(current + 1); }
-    } else if (e.deltaY < 0) {
-      if (atTop(page)) { e.preventDefault(); goTo(current - 1); }
-    }
-  }, { passive: false });
-
-  document.addEventListener('keydown', function (e) {
-    if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
-    var page = pages[current];
-    if (e.key === 'ArrowRight' || e.key === 'PageDown') { goTo(current + 1); }
-    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { goTo(current - 1); }
-    else if (e.key === 'ArrowDown' || e.key === ' ') {
-      if (atBottom(page)) { e.preventDefault(); goTo(current + 1); }
-    } else if (e.key === 'ArrowUp') {
-      if (atTop(page)) { e.preventDefault(); goTo(current - 1); }
-    }
-  });
-
-  var touchX = null, touchY = null;
-  book.addEventListener('touchstart', function (e) {
-    touchX = e.touches[0].clientX; touchY = e.touches[0].clientY;
-  }, { passive: true });
-  book.addEventListener('touchend', function (e) {
-    if (touchX === null) return;
-    var dx = e.changedTouches[0].clientX - touchX;
-    var dy = e.changedTouches[0].clientY - touchY;
-    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) {
-      if (dx < 0) goTo(current + 1); else goTo(current - 1);
-    }
-    touchX = null; touchY = null;
-  }, { passive: true });
-
-  prevBtn.addEventListener('click', function () { goTo(current - 1); });
-  nextBtn.addEventListener('click', function () { goTo(current + 1); });
-  soundBtn.addEventListener('click', function () {
-    soundOn = !soundOn;
-    soundBtn.textContent = soundOn ? 'Sound: On' : 'Sound: Off';
-    soundBtn.setAttribute('aria-pressed', String(soundOn));
-    if (soundOn) paperSound();
-  });
-  document.addEventListener('pointerdown', function () {
-    if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
-  });
-  document.addEventListener('keydown', function () {
-    if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
-  });
-
-  document.querySelectorAll('[data-page]').forEach(function (a) {
-    a.addEventListener('click', function (e) {
-      e.preventDefault();
-      goTo(parseInt(a.getAttribute('data-page'), 10) - 1);
-      var target = document.getElementById('page-' + a.getAttribute('data-page'));
-      if (target) target.scrollTop = 0;
-    });
-  });
-
-  var start = 0;
-  var hash = (location.hash || '').replace('#', '');
-  if (hash.indexOf('page-') === 0) {
-    start = Math.max(0, Math.min(total - 1, parseInt(hash.slice(5), 10) - 1 || 0));
-  } else if (hash) {
-    var el = document.getElementById(hash);
-    if (el) {
-      var pg = el.closest('.page');
-      if (pg) start = pages.indexOf(pg);
-    }
-  }
-  if (start !== 0) {
-    pages.forEach(function (p, i) {
-      p.classList.remove('active', 'before', 'after');
-      if (i < start) p.classList.add('before');
-      else if (i > start) p.classList.add('after');
-      else p.classList.add('active');
-    });
-    current = start;
-    nowEl.textContent = 'PAGE ' + (start + 1) + ' OF ' + total;
-    prevBtn.disabled = (start === 0);
-    nextBtn.disabled = (start === total - 1);
-  }
-  reveal(pages[current]);
+  }, { threshold: 0.12 });
+  els.forEach(function (el) { io.observe(el); });
 })();
 
 // Wishlist: show the confirmation once the background form posts.
